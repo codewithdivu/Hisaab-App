@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Hisaab",
+    "slug": "hisaab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6C63FF"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.hisaab.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Hisaab needs camera access to capture expense receipts.",
+        "NSPhotoLibraryUsageDescription": "Hisaab needs photo library access to attach receipts.",
+        "NSFaceIDUsageDescription": "Hisaab uses Face ID for secure app access.",
+        "NSMicrophoneUsageDescription": "Hisaab needs microphone access for voice input."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6C63FF"
+      },
+      "package": "com.hisaab.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.VIBRATE",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow Hisaab to use Face ID for authentication."
+        }
+      ],
+      "expo-font"
+    ],
+    "scheme": "hisaab",
+    "extra": {
+      "eas": {
+        "projectId": "def12e21-ecfe-4ee1-ac52-b79753c39ea4"
+      }
+    }
+  }
+}
