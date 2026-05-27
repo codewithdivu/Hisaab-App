@@ -251,8 +251,8 @@ export const DashboardScreen: React.FC = () => {
             <Text style={[styles.sectionTitle, { color: colors.textPrimary }]}>Quick Actions</Text>
             <View style={styles.actionsGrid}>
               {[
-                { icon: 'bank', label: 'Loan Tracker', screen: 'LoanTracker', color: '#EF4444' },
-                { icon: 'account-group', label: 'Family', screen: 'Family', color: '#3B82F6' },
+                // { icon: 'bank', label: 'Loan Tracker', screen: 'LoanTracker', color: '#EF4444' },
+                // { icon: 'account-group', label: 'Family', screen: 'Family', color: '#3B82F6' },
                 { icon: 'robot', label: 'AI Chat', screen: 'AIChat', color: '#6C63FF' },
                 { icon: 'crown', label: 'Premium', screen: 'Premium', color: '#F59E0B' },
               ].map(({ icon, label, screen, color }) => (

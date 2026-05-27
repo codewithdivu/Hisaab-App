@@ -92,7 +92,7 @@ export const ProfileScreen: React.FC = () => {
       </LinearGradient>
 
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ padding: 16 }}>
-        {!user.isPremium && (
+        {/* {!user.isPremium && (
           <TouchableOpacity
             onPress={() => navigation.navigate('Premium')}
             style={[styles.premiumBanner, { shadowColor: '#F59E0B' }]}
@@ -106,16 +106,16 @@ export const ProfileScreen: React.FC = () => {
               <MaterialCommunityIcons name="chevron-right" size={20} color="#fff" />
             </LinearGradient>
           </TouchableOpacity>
-        )}
+        )} */}
 
-        <Section title="Account">
+        {/* <Section title="Account">
           <Row icon="account-edit" label="Edit Profile" onPress={() => {}} />
           <Row icon="account-group" label="Family" onPress={() => navigation.navigate('Family')} />
           <Row icon="bank" label="Loan Tracker" onPress={() => navigation.navigate('LoanTracker')} />
-        </Section>
+        </Section> */}
 
         <Section title="Preferences">
-          <Row
+          {/* <Row
             icon="bell-outline"
             label="Notifications"
             rightEl={
@@ -147,7 +147,7 @@ export const ProfileScreen: React.FC = () => {
                 trackColor={{ true: colors.primary }}
               />
             }
-          />
+          /> */}
           <Row
             icon="theme-light-dark"
             label="Theme"
